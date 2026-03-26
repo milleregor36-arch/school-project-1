@@ -1,0 +1,15 @@
+@include mobile {
+  .quote-content__image{
+    img{
+     width: 120px;
+    }
+  }
+}
+@include mobile-above {
+  .quote-content__image{
+    display: none;
+  }
+  .quote-content__text{
+    width: 100%;
+  }
+}

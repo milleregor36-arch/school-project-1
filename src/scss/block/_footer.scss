@@ -1,0 +1,36 @@
+.footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+.footer__inner{
+  height: 100px;
+  text-align: center;
+  padding-inline: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--base-shadow-card);
+  font-family: var(--side-font-family), sans-serif;
+  @include fluid-text(18,12)
+}
+.footer-link{
+  color: var(--another-color);
+  display: inline-flex;
+  align-items: center;
+  overflow: hidden;
+  &::after{
+    content: "";
+    display: inline-block;
+    translate: 48px;
+    transform: translateX(-24px);
+    width: 24px;
+    height: 24px;
+    background-image: url('/public/icon-github.png');
+    filter: drop-shadow(-24px 0 0 var(--text-color));
+    background-size: cover;
+    background-position: center;
+  }
+}

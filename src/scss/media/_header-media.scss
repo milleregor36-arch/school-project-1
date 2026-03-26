@@ -1,0 +1,56 @@
+@include mobile {
+  #layout-header {
+    height: 60px;
+  }
+  .header-logo {
+    svg{
+      width: 166px;
+    }
+  }
+  .wrapper-button{
+    width: 130px;
+    margin-top: 0;
+  }
+  .button-switcher__body{
+    width: 69px;
+    height: 36px;
+    &::before{
+      width: 32px;
+      right: 2px;
+    }
+    .theme-icon--dark{
+      margin-left: 12px;
+      svg{
+        width: 10px;
+      }
+    }
+    .theme-icon--light{
+      margin-right: 11px;
+      svg{
+        width: 14px;
+      }
+    }
+  }
+  .button-menu{
+    width: 35px ;
+    border-radius: 10px;
+    &::before{
+      width: 22px;
+      height: 2px;
+      top: 9px;
+      left: 6px;
+      box-shadow: 0 6.5px 0 var(--text-color);
+    }
+    &::after{
+      width: 22px;
+      height: 2px;
+      bottom: 9px;
+      left: 6px;
+    }
+  }
+}
+@include mobile {
+  :root{
+    --container-padding-x: 20px;
+  }
+}

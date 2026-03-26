@@ -1,0 +1,31 @@
+@include mobile{
+  .main__cards-section{
+    margin-top: 0 !important;
+    gap: 20px !important;
+  }
+  .card-events{
+    padding-inline: 24px;
+    padding-block: 16px;
+  }
+  .card-duty{
+    padding-inline: 24px;
+    padding-block: 16px;
+  }
+  .card-schedule{
+    padding-inline: 24px;
+    padding-block: 16px;
+    gap: 8px;
+    &__information{
+      gap: 10px;
+    }
+  }
+  .schedule-block{
+    padding-inline: 8px;
+  }
+
+}
+//@include mobile-above{
+//  .footer__inner{
+//    width: 100%;
+//  }
+//}

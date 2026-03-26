@@ -1,0 +1,95 @@
+.events-page{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  header{
+    flex-shrink: 0;
+  }
+  main{
+    flex-grow: 1;
+  }
+  footer{
+    flex-shrink: 0;
+  }
+}
+.events-section{
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  &__title{
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(20,14);
+    margin-right: auto;
+  }
+  .events-section__body{
+    width: clamp(300px, 100%, 1400px);
+    display: grid;
+    padding: 16px;
+  }
+}
+.event-body{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--base-shadow-card);
+  padding: 16px;
+  &__image{
+    width: 100%;
+    aspect-ratio: 2;
+    border-radius: var(--border-radius-input);
+    box-shadow: 0 0 7px 5px rgb(0 0 0 / 25%);
+    position: relative;
+    overflow: hidden;
+    &::before{
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--event-img) no-repeat center / cover;
+      transition: transform 0.6s ease;
+    }
+    @include hover{
+      box-shadow: none;
+      &::before {
+        transform: scale(1.05);
+      }
+    }
+  }
+  &__info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+}
+.info-title{
+  font-family: var(--base-font-family), sans-serif;
+  padding-block: 8px;
+  color: var(--another-color);
+  @include fluid-text(22,12);
+}
+.info-desc{
+  width: 80%;
+  font-family: var(--side-font-family), sans-serif;
+  @include fluid-text(18,10);
+}
+.event-button-link{
+  color: var(--another-color);
+  font-family: var(--side-font-family), sans-serif;
+  padding: 0.5em;
+  border: 1px solid var(--base-color);
+  border-radius: var(--border-radius-small);
+  box-shadow: var(--base-shadow-input);
+  @include fluid-text(18,10);
+  margin-left: auto;
+  @include hover{
+    border: 1px solid var(--another-color);
+  }
+}
+
+
+

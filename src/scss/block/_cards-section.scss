@@ -1,0 +1,307 @@
+.card-events{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  width: clamp(300px, 70vw, 700px);
+  padding-block: var(--card-padding-y);
+  padding-inline: var(--card-padding-x);
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--base-shadow-card);
+  @include hover{
+    box-shadow: var(--base-shadow-card-inset);
+  }
+  &__name{
+    margin-right: auto;
+    a{
+      color: var(--another-color);
+      @include fluid-text(30, 20);
+      font-family: var(--side-font-family), sans-serif;
+      &::before{
+        content: '';
+        display: inline-block;
+        margin-right: 1.8vw;
+        margin-bottom: 0.1em;
+        @include fluid-width(12, 8);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background-color: var(--another-color);
+      }
+    }
+  }
+  &__signature{
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(18, 12);
+    margin-right: auto;
+  }
+  &__navigation-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-right: auto;
+    gap: 12px;
+    width: 100%;
+  }
+}
+.first-event{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  &__title{
+    color: var(--another-color);
+    font-family: var(--base-font-family), sans-serif;
+    @include fluid-text(18, 12);
+  }
+  &__img-wrapper{
+    border-radius: var(--border-radius-input);
+    box-shadow: 0 0 7px 5px rgb(0 0 0 / 25%);
+    width: 100%;
+    aspect-ratio: 2;
+    position: relative;
+    overflow: hidden;
+    &::before{
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--event-img) no-repeat center / cover;
+      transition: transform 0.6s ease;
+    }
+    @include hover{
+      box-shadow: none;
+      &::before {
+        transform: scale(1.05);
+      }
+    }
+  }
+  &__about{
+    font-family: var(--side-font-family), sans-serif;
+    font-weight: 400;
+    @include fluid-text(18, 10);
+    text-align: center;
+  }
+}
+.button-seemore{
+  font-family: var(--base-font-family), sans-serif;
+  font-weight: 300;
+  @include fluid-text(12, 8);
+  color: var(--base-text-color);
+  flex-grow: 0;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 1em;
+  padding-inline: 1.4em;
+  box-shadow: var(--base-shadow-input);
+  border-radius: var(--border-radius-small);
+  border: 1px solid var(--base-color);
+  @include hover{
+    border: 1px solid var(--another-color);
+  }
+}
+.person-information{
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding-block: 16px;
+  justify-content: space-around;
+  width: 100%;
+  box-shadow: var(--base-shadow-input-inset);
+  border-radius: var(--border-radius-input);
+  &__title{
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(16, 10);
+  }
+  &__amount-solo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--side-font-family), sans-serif;
+    font-weight: 500;
+    @include fluid-text(16, 12);
+    &::after{
+      content: 'Лично';
+      display: inline-block;
+      @include fluid-text(15, 11);
+      font-family: var(--side-font-family), sans-serif;
+      font-weight: 400;
+    }
+  }
+  &__amount-class{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 500;
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(16, 12);
+    &::after{
+      content: "Классом";
+      display: inline-block;
+      @include fluid-text(15, 11);
+      font-family: var(--side-font-family), sans-serif;
+      font-weight: 400;
+    }
+  }
+}
+
+
+.card-duty{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  width: clamp(300px, 70vw, 700px);
+  padding-block: var(--card-padding-y);
+  padding-inline: var(--card-padding-x);
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--base-shadow-card);
+  @include hover{
+    box-shadow: var(--base-shadow-card-inset);
+  }
+  &__name{
+    margin-right: auto;
+    color: var(--another-color);
+    @include fluid-text(30, 20);
+    font-family: var(--side-font-family), sans-serif;
+    &::before{
+      content: '';
+      display: inline-block;
+      margin-right: 1.8vw;
+      margin-bottom: 0.1em;
+      @include fluid-width(12, 8);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background-color: var(--another-color);
+    }
+  }
+  &__information{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+}
+.class-information-duty{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-block: 16px;
+  border-radius: var(--border-radius-input);
+  box-shadow: var(--base-shadow-input-inset);
+  &__title{
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(16, 10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  &__names{
+    font-family: var(--base-font-family), sans-serif;
+    color: var(--another-color);
+    @include fluid-text(16, 10);
+  }
+}
+.person-information-duty{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  &__status{
+    font-family: var(--side-font-family), sans-serif;
+    color: var(--another-color);
+    @include fluid-text(16, 12);
+    padding: 0.5em;
+    border-radius: var(--border-radius-small);
+    box-shadow: var(--base-shadow-input);
+  }
+  &__pass{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(16, 9);
+    font-weight: 500;
+    &::before{
+      content: 'Кол-во пропусков:';
+      display: inline-block;
+      font-weight: 400;
+    }
+  }
+}
+.card-schedule{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  width: clamp(300px, 70vw, 700px);
+  padding-block: var(--card-padding-y);
+  padding-inline: var(--card-padding-x);
+  border-radius: var(--border-radius-card);
+  box-shadow: var(--base-shadow-card);
+  @include hover{
+    box-shadow: var(--base-shadow-card-inset);
+  }
+  &__title{
+    margin-right: auto;
+    color: var(--another-color);
+    @include fluid-text(30, 20);
+    font-family: var(--side-font-family), sans-serif;
+    &::before{
+      content: '';
+      display: inline-block;
+      margin-right: 1.8vw;
+      margin-bottom: 0.1em;
+      @include fluid-width(12, 8);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background-color: var(--another-color);
+    }
+  }
+  &__information{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+.schedule-block{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: min(12px);
+  padding-block: 12px;
+  padding-inline: 14px;
+  border-radius: var(--border-radius-input);
+  box-shadow: var(--base-shadow-input);
+  &__title{
+    font-family: var(--side-font-family), sans-serif;
+    @include fluid-text(20, 12);
+  }
+  &__list{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    @include fluid-text(16, 9);
+    width: 100%;
+    li{
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--side-font-family), sans-serif;
+    }
+  }
+  &__name{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    @include fluid-text(16, 8);
+    font-family: var(--side-font-family), sans-serif;
+    color: var(--another-color);
+  }
+}

@@ -1,0 +1,58 @@
+.auth-page {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  font-family: 'Unbounded', sans-serif;
+}
+.auth-wrapper {
+  width: clamp(350px, 43vw, 622px);
+  background-color: var(--base-color);
+  border: 1px solid var(--another-color);
+  border-radius: var(--border-radius-card);
+  display: flex;
+  justify-content: center;
+  padding-block: 12px;
+}
+.auth-card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  .input-group{
+    font-family: var(--side-font-family), sans-serif;
+    width: 100%;
+  }
+  p {
+    font-family: 'Montserrat', sans-serif;
+    @include fluid-text(20,14)
+  }
+  .login-btn{
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+    background-color: var(--base-color);
+    border-radius: var(--border-radius-small);
+    border: 1px solid var(--base-color);
+    box-shadow: 8px 8px 10px rgba(0, 0, 0, 0.15), -8px -8px 10px rgba(255, 255, 255, 0.6);
+    @include hover(){
+      border: 1px solid var(--another-color);
+    }
+  }
+}
+.auth-title{
+  span {
+    color: var(--another-color);
+  }
+}
+.input-group{
+  input{
+    border: 1px solid grey;
+    border-radius: 5px;
+  }
+}
+.error-text{
+  font-family: 'Montserrat', sans-serif;
+  @include fluid-text(16,12);
+  color: red;
+}

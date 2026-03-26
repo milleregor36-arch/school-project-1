@@ -1,0 +1,120 @@
+#layout-header{
+  height: 100px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--base-color);
+}
+.layout-header__inner{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.wrapper-button{
+  height: var(--button-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 194px;
+}
+.header-logo{
+  width: 205px;
+  height: auto;
+  transition-duration: inherit;
+  @include hover{
+    transform: scale(1.05);
+  }
+  svg{
+    #secondLogoText{
+      fill: var(--another-color);
+    }
+  }
+}
+.button-switcher{
+  display: inline-block;
+  border-radius: 100px;
+  border: 1px solid var(--base-color);
+  box-shadow: var(--base-shadow-input);
+  @include hover{
+    border: var(--border-hover);
+  }
+  &__body{
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    height: var(--button-height);
+    width: 94px;
+    border-radius: 100px;
+    &::before{
+      content: "";
+      display: block;
+      position: absolute;
+      z-index: -1;
+      width: 40px;
+      aspect-ratio: 1;
+      background-color: #FFFFFF;
+      border-radius: 100%;
+      right: 3px;
+      left: auto;
+      transition: transform 0.3s ease;
+    }
+  }
+}
+.theme-icon--dark{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 15px;
+  svg {
+    width: 14px;
+    height: auto;
+  }
+}
+.theme-icon--light{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 13px;
+  svg {
+    width: 20px;
+    height: auto;
+    margin: 0;
+  }
+}
+.button-menu{
+  @include square(var(--button-height));
+  box-shadow: var(--base-shadow-input);
+  background-color: var(--base-color);
+  border-radius: var(--border-radius-input);
+  position: relative;
+  border: 1px solid var(--base-color);
+  &::before{
+    position: absolute;
+    content: '';
+    width: 30px;
+    height: 3px;
+    border-radius: 4px;
+    background-color: var(--text-color);
+    top: 12px;
+    left: 8px;
+    box-shadow: 0 9.5px 0 var(--text-color);
+  }
+  &::after{
+    position: absolute;
+    content: '';
+    width: 30px;
+    height: 3px;
+    border-radius: 4px;
+    background-color: var(--text-color);
+    bottom: 12px;
+    left: 8px;
+  }
+  @include hover{
+    transform: none;
+    border: 1px solid var(--another-color);
+  }
+}

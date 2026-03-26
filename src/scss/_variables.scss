@@ -1,0 +1,35 @@
+:root {
+  --base-color: #F2F2F2;
+  --side-color: #14131A;
+  --text-color: #000000;
+
+  --another-color: #0084FF;
+  --another-color-side: #87B5FF;
+  --color-overlay: rgba(148, 148, 148, 0.3);
+
+  --border-hover: 1px solid var(--another-color);
+  --border-radius-input: 15px;
+  --border-radius-small: 10px;
+  --border-radius-card: 30px;
+
+  --base-shadow-input: 8px 8px 10px rgba(0, 0, 0, 0.15), -8px -8px 10px rgba(255, 255, 255, 0.6);
+  --base-shadow-input-inset: 4px 4px 6px rgba(0, 0, 0, 0.15) inset, -5px -5px 4px rgba(255, 255, 255, 0.6) inset;
+
+  --base-shadow-card: 8px 8px 10px rgba(0, 0, 0, 0.20), -8px -8px 10px rgba(255, 255, 255, 0.6);
+  --base-shadow-card-inset: 8px 8px 10px rgba(0, 0, 0, 0.20) inset, -8px -8px 10px rgba(255, 255, 255, 0.6) inset;
+
+  --base-font-family: 'Unbounded';
+  --side-font-family: 'Montserrat';
+
+  --container-width: 1356px;
+  --container-padding-x: 60px;
+
+  --card-padding-x: 45px;
+  --card-padding-y: 26px;
+
+  --transition-duration: 0.2s;
+
+  --button-height: 48px;
+
+
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход | SchoolPortal</title>
+  <link rel="stylesheet" href="/src/scss/main.scss">
+</head>
+<body class="auth-page">
+
+<div class="auth-wrapper">
+  <form id="login-form" class="auth-card">
+    <h1 class="auth-title">School<span>Portal</span></h1>
+    <p class="auth-subtitle">Система входа пользователя</p>
+
+    <div class="input-group">
+      <input type="text" id="login" required placeholder=" ">
+      <label for="login">Логин</label>
+    </div>
+
+    <div class="input-group">
+      <input type="password" id="password" required placeholder=" ">
+      <label for="password">Пароль</label>
+    </div>
+
+    <button type="submit" class="login-btn">Войти</button>
+
+    <p id="error-msg" class="error-text"></p>
+  </form>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

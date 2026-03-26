@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta
+    http-equiv="X-UA-Compatible"
+    content="ie=edge"
+  >
+  <title>Мероприятия | SchoolPortal</title>
+  <link rel="stylesheet" href="/src/scss/main.scss">
+</head>
+<body class="events-page">
+
+<header id="layout-header">
+
+</header>
+
+<main class="main">
+  <section class="events-section container">
+    <h2 class="events-section__title">Все мероприятия:</h2>
+    <div id="events-all" class="events-section__body">
+
+    </div>
+  </section>
+</main>
+
+
+<footer id="layout-footer" class="footer container">
+
+</footer>
+
+<dialog class="overlay-body" id="mobileOverlay">
+  <form class="overlay-body__close-button-wrapper" method='dialog'>
+    <div class="overlay-header">
+      <h2 class="overlay-header__name">Меню</h2>
+      <button
+        class="overlay-header__close-button"
+        type="submit">
+      </button>
+    </div>
+    <div class="overlay-menu">
+      <ul id="layout-overlay-menu" class="overlay-menu__list">
+
+      </ul>
+    </div>
+    <button
+      class="overlay-btn-logout"
+      type="button"
+      id="logout-btn"
+    >
+      Выход из акаунта
+    </button>
+  </form>
+</dialog>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

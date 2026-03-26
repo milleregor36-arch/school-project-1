@@ -1,0 +1,92 @@
+@import
+  "./variables.scss",
+  "./normalize.scss",
+  "./fonts.scss",
+  "./mixins.scss",
+  "./media.scss"
+;
+
+@import
+  "./block/header",
+  "./block/overlay-menu",
+  "./block/quote-section",
+  "./block/cards-section",
+  "./block/footer"
+;
+
+@import
+  "./media/header-media",
+  "./media/quote-section-media",
+  "./media/card-section-media",
+  "./media/events-media"
+;
+
+@import
+  "./pages/login.scss",
+  "./pages/events.scss"
+;
+
+.container {
+  max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+  margin-inline: auto;
+  padding-inline: var(--container-padding-x);
+}
+
+a,
+button,
+textarea,
+svg * {
+  transition-duration: var(--transition-duration);
+}
+a {
+  text-decoration: none;
+}
+h1,h2,h3 {
+  font-weight: 400;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  border: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+  clip-path: inset(100%) !important;
+  clip: rect(0 0 0 0) !important;
+  overflow: hidden !important;
+}
+
+body{
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+body.dark-theme{
+  --base-color: #16141E;
+  --text-color: #FFFFFF;
+
+  --base-shadow-input: -2px -2px 6px rgba(255, 255, 255, 0.1), 4px 4px 6px rgba(0, 0, 0, 0.6);
+  --base-shadow-input-inset: -2px -2px 6px rgba(255, 255, 255, 0.1) inset, 4px 4px 6px rgba(0, 0, 0, 0.6) inset;
+
+  --base-shadow-card: -6px -6px 10px rgba(255, 255, 255, 0.06), 6px 6px 10px rgba(0, 0, 0, 0.5);
+  --base-shadow-card-inset: -6px -6px 10px rgba(255, 255, 255, 0.06) inset, 6px 6px 10px rgba(0, 0, 0, 0.5) inset;
+  .button-switcher__body::before{
+    right: auto;
+    left: 3px;
+  }
+}
+
+.main{
+  &__quote-section{
+    padding-block: 30px;
+  }
+  &__cards-section{
+    display: grid;
+    grid-template-columns: max-content;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+  }
+}

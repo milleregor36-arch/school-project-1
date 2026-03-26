@@ -1,0 +1,31 @@
+.quote-content{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  &__text{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 60%;
+    cite{
+      font-family: var(--base-font-family), sans-serif;
+      @include fluid-text(22, 12);
+      color: var(--another-color);
+    }
+    p{
+      font-family: var(--side-font-family), sans-serif;
+      @include fluid-text(20, 12);
+      margin-left: 20px;
+    }
+  }
+  &__image{
+    width: 144px;
+    overflow: hidden;
+    display: inline-block;
+    img{
+      width: 100%;
+      transform: translateX(-144px);
+      filter: drop-shadow(144px 0 0 var(--text-color));
+    }
+  }
+}
